@@ -41,7 +41,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use(passport.initialize());
 
 // rota para a documentação Swagger, antes das demais rotas da API
-app.use('/api-docs', swagger.serve, swagger.setup(swagger_saida));
+app.use('/api/docs', swagger.serve, swagger.setup(swagger_saida));
 
 app.use('/', rotasIndex);
 app.use('/api/usuarios', rotasUsuarios);

@@ -7,7 +7,7 @@ exports.index = async function (req, res) {
     tecnologias: ["Node.js", "Express", "Sequelize", "MySQL", "JWT", "Swagger"],
     status: "online",
     timestamp: new Date().toLocaleString(),
-    documentacao: "/api-docs"
+    documentacao: "/api/docs"
   };
   // Configuração de cache HTTP: não permitir cacheamento (informação dinâmica)
   res.set('Cache-Control', 'no-store');
