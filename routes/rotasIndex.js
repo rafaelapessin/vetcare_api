@@ -9,4 +9,8 @@ router.get('/',
   controllerIndex.index
 );
 
+/* Também responde em /api e /api/ (deploy Alwaysdata) */
+router.get('/api', controllerIndex.index);
+router.get('/api/', controllerIndex.index);
+
 module.exports = router;
