@@ -1,4 +1,7 @@
 ### Executar: npm start
 
-- [http://localhost:3000/](http://localhost:3000/)
-- [http://localhost:3000/api-docs/](http://localhost:3000/api-docs/)
+- [API](http://localhost:3000/)
+- [Swagger](http://localhost:3000/api-docs/)
+
+- [API - Always Data](https://rafaelapessin.alwaysdata.net/api)
+- [Swagger - Always Data](https://rafaelapessin.alwaysdata.net/api/docs/)
